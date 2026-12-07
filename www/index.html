@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lexicon</title>
+<style>
+@font-face{font-family:Unbounded;src:url(fonts/unbounded.woff2) format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:Manrope;src:url(fonts/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Cairo;src:url(fonts/cairo.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+:root{--void:#070b1a;--glass:rgba(22,30,68,.58);--line:rgba(140,160,255,.2);--tx:#e8ecff;--mut:#8f9acb;--cy:#22d3ee;--uv:#8b5cf6;--mg:#f472b6;--gr:#34f5a1;--no:#ff6b81;--grad:linear-gradient(135deg,#22d3ee,#8b5cf6 62%,#f472b6);color-scheme:dark}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:var(--void)}
+body{margin:0;color:var(--tx);font:16px/1.65 Manrope,Cairo,system-ui,sans-serif}
+body::before,body::after{content:"";position:fixed;z-index:-1;width:70vmax;height:70vmax;border-radius:50%;filter:blur(90px);opacity:.38;animation:drift 30s ease-in-out infinite alternate;pointer-events:none}
+body::before{background:#4f46e5;top:-30vmax;left:-25vmax}
+body::after{background:#0e7490;bottom:-35vmax;right:-30vmax;animation-delay:-15s}
+@keyframes drift{to{transform:translate(8vmax,6vmax) scale(1.15)}}
+main{max-width:720px;margin:0 auto;padding:calc(14px + env(safe-area-inset-top,0px)) 16px calc(104px + env(safe-area-inset-bottom,0px))}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.logo{font:700 1.25rem Unbounded,sans-serif;letter-spacing:.02em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pill{font-size:.8rem;font-weight:700;padding:5px 12px;border-radius:99px;border:1px solid var(--line);background:var(--glass);color:var(--cy)}
+h2{font:600 1.15rem Unbounded,sans-serif;margin:.3em 0}.mut{color:var(--mut)}
+.card,.q{position:relative;overflow:hidden;background:var(--glass);border:1px solid var(--line);border-radius:24px;padding:18px 20px;margin:14px 0;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:1px;background:linear-gradient(90deg,transparent,rgba(180,200,255,.55),transparent)}
+.wc::after{content:"";position:absolute;left:0;top:18px;bottom:18px;width:3px;border-radius:3px;background:var(--grad)}
+.wc{animation:rise .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*110ms)}
+@keyframes rise{from{opacity:0;transform:translateY(26px) scale(.98);filter:blur(6px)}}
+.hw{font:600 1.75rem Unbounded,sans-serif;color:var(--gr);margin:0;text-shadow:0 0 24px rgba(52,245,161,.45)}
+.ipa{color:var(--mut);margin-bottom:6px}
+.row{margin:12px 0}.lb{display:block;font-size:.8rem;font-weight:700;color:var(--cy);margin-bottom:2px}
+.row p,.qt{margin:.15em 0;white-space:pre-wrap}.qt{font-weight:700;font-size:1.02rem}
+.ar{direction:rtl;text-align:right;line-height:1.95;font-size:1.05rem}
+.tag{font-size:.78rem;color:var(--uv);font-weight:700;margin:2px 0 8px;filter:brightness(1.6)}
+button{font:inherit;font-size:.95rem;font-weight:700;padding:12px 18px;border-radius:16px;border:1px solid var(--line);background:var(--glass);color:var(--tx);transition:transform .15s,box-shadow .2s}
+button:active{transform:scale(.95)}
+.btn{background:var(--grad);color:#06091a;border:0;font-weight:800;padding:15px 24px;box-shadow:0 10px 32px -10px rgba(139,92,246,.85)}
+.hero{text-align:center;padding:26px 20px}.ht{font-size:1.3rem;margin:14px 0 4px}
+.ring{position:relative;margin:0 auto;aspect-ratio:1}.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:7;stroke-linecap:round}.rt{stroke:rgba(140,160,255,.16)}
+.rf{transition:stroke-dashoffset 1.5s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 0 6px rgba(139,92,246,.7))}
+.rc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.rn{font:700 2.6rem/1 Unbounded,sans-serif}.rs{color:var(--mut);font-size:.85rem;margin-top:4px}
+.orb{position:absolute;inset:0;animation:spin 16s linear infinite}
+.orb::before{content:"";position:absolute;top:calc(7.8% - 4.5px);left:50%;margin-left:-4.5px;width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 14px 4px var(--cy)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.opt{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;margin:8px 0;border:1px solid var(--line);border-radius:16px;background:rgba(10,15,40,.4);transition:border-color .2s,background .2s,box-shadow .2s}
+.opt input{appearance:none;-webkit-appearance:none;flex:none;width:20px;height:20px;margin:3px 0 0;border:2px solid var(--mut);border-radius:50%;transition:.2s}
+.opt input:checked{border-color:var(--cy);background:radial-gradient(var(--cy) 42%,transparent 48%)}
+.opt:has(input:checked){border-color:var(--cy);background:rgba(34,211,238,.1);box-shadow:0 0 26px -8px rgba(34,211,238,.6)}
+.opt.ok{border-color:var(--gr);background:rgba(52,245,161,.12);box-shadow:0 0 26px -8px rgba(52,245,161,.7);animation:pop .5s}
+.opt.bad{border-color:var(--no);background:rgba(255,107,129,.12);animation:shake .45s}
+@keyframes pop{40%{transform:scale(1.025)}}@keyframes shake{25%{transform:translateX(-6px)}60%{transform:translateX(5px)}}
+.exp{margin-top:10px;padding:8px 12px;border-left:3px solid var(--uv);font-size:.95rem;color:#cfd6ff;white-space:pre-wrap}
+.qprog{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;height:4px;border-radius:4px;background:rgba(140,160,255,.18);margin:6px 0}
+.qprog i{display:block;height:100%;width:0;border-radius:4px;background:var(--grad);box-shadow:0 0 12px var(--cy);transition:width .35s}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grid .card{margin:0;padding:16px}
+.big{font:700 1.9rem/1.2 Unbounded,sans-serif;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.days{display:flex;gap:6px;justify-content:center;margin-top:8px}
+.days i{width:16px;height:16px;border-radius:5px;background:rgba(140,160,255,.14)}
+.days i.lit{background:var(--grad);box-shadow:0 0 10px rgba(34,211,238,.6)}.days i.now{outline:2px solid var(--cy);outline-offset:2px}
+.chip{display:inline-block;border-radius:99px;padding:4px 13px;margin:4px 4px 0 0;font-size:.88rem;font-weight:700;border:1px solid var(--line);background:var(--glass)}
+.chip.w{border-color:var(--no);color:var(--no)}.chip.s{border-color:var(--gr);color:var(--gr)}
+.swrow{display:flex;justify-content:space-between;align-items:center;font-weight:700}
+.sw{appearance:none;-webkit-appearance:none;width:54px;height:30px;border-radius:99px;background:rgba(140,160,255,.2);position:relative;transition:.25s}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:.25s}
+.sw:checked{background:var(--grad)}.sw:checked::after{transform:translateX(24px)}
+input[type=time]{font:inherit;font-weight:700;color:var(--tx);background:rgba(10,15,40,.5);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:14px 10px 14px 0;color-scheme:dark}
+.nav{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom,0px));width:min(92vw,420px);display:flex;gap:4px;padding:6px;border-radius:26px;border:1px solid var(--line);background:rgba(14,20,50,.78);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 14px 40px -12px #000;z-index:10}
+.nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 4px;font-size:.72rem;border:0;background:none;color:var(--mut)}
+.nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nav button.on{color:var(--tx);background:linear-gradient(180deg,rgba(139,92,246,.28),rgba(34,211,238,.1));box-shadow:inset 0 0 0 1px var(--line)}
+.nav button.on svg{stroke:var(--cy);filter:drop-shadow(0 0 6px var(--cy))}
+[id^=v]:not([hidden]){animation:in .35s ease}@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.err{color:var(--no)}
+@media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<header class="top"><div class="logo">Lexicon</div><div id="chip" class="pill"></div></header>
+<div id="v0"></div><div id="v1" hidden></div><div id="v2" hidden></div>
+</main>
+<nav class="nav">
+<button id="t0" class="on"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(-25 12 12)"/></svg>Today</button>
+<button id="t1"><svg viewBox="0 0 24 24"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>Progress</button>
+<button id="t2"><svg viewBox="0 0 24 24"><path d="M6 17v-6a6 6 0 1 1 12 0v6l1.5 2h-15zM10 21h4"/></svg>Reminders</button>
+</nav>
+<script>
+const $=s=>document.querySelector(s),K="lexicon-v1";
+const h=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const dk=d=>{d=d||new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+let W=[],P={},cur=null,S=(()=>{try{const s=JSON.parse(localStorage.getItem(K));if(s)return s}catch(e){}return{next:0,hist:[],stats:{},q:{},notif:{on:false,h:20,m:0}}})();
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const LN=window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.LocalNotifications;
+
+Promise.all([fetch("data/words.json"),fetch("data/passages.json")]).then(r=>Promise.all(r.map(x=>x.json()))).then(([w,p])=>{W=w;P=p;renderAll()}).catch(()=>{$("#v0").textContent="Could not load the lesson database."});
+
+let rid=0;
+const reduce=!!(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches);
+function count(el,to,suf=""){if(reduce){el.textContent=to+suf;return}const t0=performance.now(),f=t=>{const p=Math.min(1,(t-t0)/1000),e=1-Math.pow(1-p,3);el.textContent=Math.round(to*e)+suf;if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+function ring(pct,size,to,sub,suf=""){
+ const R=54,C=2*Math.PI*R,id="g"+(++rid),w=h("div","ring");w.style.width=size+"px";
+ w.innerHTML=`<svg viewBox="0 0 128 128"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".6" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs><circle class="rt" cx="64" cy="64" r="${R}"/><circle class="rf" cx="64" cy="64" r="${R}" stroke="url(#${id})" stroke-dasharray="${C}" stroke-dashoffset="${C}"/></svg>`;
+ const c=h("div","rc"),n=h("div","rn","0");c.append(n,h("div","rs",sub));w.append(c);
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{w.querySelector(".rf").style.strokeDashoffset=C*(1-Math.min(1,pct));count(n,to,suf)}));return w}
+function streakInfo(){const ds=new Set(S.hist.map(x=>x.date));let st=0,d=new Date();if(!ds.has(dk(d)))d.setDate(d.getDate()-1);while(ds.has(dk(d))){st++;d.setDate(d.getDate()-1)}return{st,ds}}
+function row(lb,txt,ar){const r=h("div","row"),p=h("p",ar?"ar":null,txt);if(!ar)p.dir="auto";r.append(h("span","lb",lb),p);return r}
+const rx=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+const LBL={cloze:"Sentence completion",context:"Meaning in context",word:"Definition recognition"};
+const fm=w=>w.example.match(new RegExp("\\b"+rx(w.word.toLowerCase().replace(/[ey]$/,""))+"\\w*","i"));
+const hs=s=>[...s].reduce((a,c)=>a+c.charCodeAt(0),0);
+function mk(w,t){
+ const o=shuffle(W.filter(x=>x.word!==w.word)),m=fm(w);let q,opts;
+ if(t==="cloze"){if(!m)return null;q="Choose the word that best completes the sentence:\n“"+w.example.replace(m[0],"_____")+"”";opts=[w.word,...o.slice(0,3).map(x=>x.word)]}
+ else if(t==="context"){q="In this sentence, what does “"+(m?m[0]:w.word)+"” most nearly mean?\n“"+w.example+"”";opts=[w.definition,...o.slice(0,3).map(x=>x.definition)]}
+ else{q="Which word fits this meaning?\n"+w.definition;opts=[w.word,...o.slice(0,3).map(x=>x.word)]}
+ const c=opts[0];opts=shuffle(opts);
+ return{type:LBL[t],q,options:opts,answer:opts.indexOf(c),explain:w.word+" — "+w.arabic+"\n“"+w.example+"”",target:w.word,key:w.word+"|"+t}}
+function item(w,i,used){
+ if(w.q&&!used.has(w.word+"|auth")){used.add(w.word+"|auth");return{...w.q,target:w.word,key:w.word+"|auth"}}
+ const T=["cloze","context","word"];
+ for(let k=0;k<3;k++){const t=T[(hs(w.word)+i+k)%3];if(used.has(w.word+"|"+t))continue;const it=mk(w,t);if(it){used.add(it.key);return it}}
+ return null}
+const pr=w=>{const s=S.stats[w.word];return s?(s.last||0)+s.c/s.t*1e12:0};
+function start(){
+ const i=S.next,sat=new Date().getDay()===6,fresh=W.slice(i*5,i*5+5),seen=W.slice(0,i*5),used=new Set(),items=[];
+ if(sat){const ord=shuffle(W.slice(0,i*5+5)).sort((a,b)=>pr(a)-pr(b));
+  for(let n=0;items.length<40&&n<ord.length*4;n++){const it=item(ord[n%ord.length],n,used);if(it)items.push(it)}}
+ else{fresh.forEach((w,n)=>{const it=item(w,n,used);if(it)items.push(it)});
+  const ord=shuffle(seen.length?seen:fresh).sort((a,b)=>pr(a)-pr(b));
+  for(let n=0;items.length<8&&n<ord.length*4;n++){const it=item(ord[n%ord.length],n+5,used);if(it)items.push(it)}}
+ return{i,sat,items:shuffle(items),done:false}}
+function today(){
+ const r=$("#v0");r.replaceChildren();
+ if(!cur){
+  if((S.next+1)*5>W.length){r.append(h("p",null,"You’ve finished every lesson in the database. New lessons arrive with app updates."));return}
+  const sat=new Date().getDay()===6,dn=S.hist.some(x=>x.date===dk()),{st,ds}=streakInfo();let wk=0;for(let k=0;k<7;k++){const d=new Date();d.setDate(d.getDate()-k);if(ds.has(dk(d)))wk++}
+  const c=h("div","card hero"),rg=ring(wk/7,200,st,"day streak");rg.insertAdjacentHTML("afterbegin",'<div class="orb"></div>');
+  const b=h("button","btn",(dn?"Continue with lesson ":"Start lesson ")+(S.next+1));b.onclick=()=>{cur=start();today()};
+  c.append(rg,h("h2","ht","Lesson "+(S.next+1)+" of "+Math.floor(W.length/5)),h("p","mut",dn?"Today’s lesson is done. Come back tomorrow, or keep going now.":sat?"Saturday: five new words and a cumulative review test.":"Five new words, a reading passage and an 8-question quiz."),b);r.append(c);return}
+ const L=Object.assign({words:W.slice(cur.i*5,cur.i*5+5)},P[cur.i+1]);
+ L.words.forEach((w,n)=>{const c=h("section","card wc");c.style.setProperty("--i",n);c.append(h("h2","hw",w.word),h("div","ipa",w.ipa),row("English definition",w.definition),row("Egyptian Arabic meaning",w.arabic,1),row("Nuance and distinction",w.nuance));
+  const e=row("Example",w.example);e.append(h("p","ar",w.exampleAr));c.append(e,row("Collocations and patterns",w.collocations.join("  •  ")));r.append(c)});
+ if(L.passage){const p=h("section","card");p.append(h("h2",null,"Reading passage"),h("p",null,L.passage),h("span","lb","Egyptian Arabic translation"),h("p","ar",L.passageAr));r.append(p)}
+ r.append(h("h2",null,"Quiz · "+cur.items.length+" questions"));
+ let qf=null;if(!cur.done){const qp=h("div","qprog");qf=h("i");qp.append(qf);r.append(qp)}
+ const upd=()=>{if(qf)qf.style.width=cur.items.filter((_,i)=>document.querySelector(`input[name=q${i}]:checked`)).length/cur.items.length*100+"%"};
+ if(cur.done){const c=h("div","card hero"),n=cur.items.length;c.append(ring(cur.sc/n,170,cur.sc,"of "+n),h("p","mut",Math.round(cur.sc/n*100)+"% correct. Review each answer below."));r.append(c)}
+ cur.items.forEach((it,i)=>{const b=h("div","q");b.id="q"+i;b.append(h("div","qt",(i+1)+". "+it.q),h("div","tag",it.type));
+  it.options.forEach((o,j)=>{const l=h("label","opt"),x=document.createElement("input");x.type="radio";x.name="q"+i;x.onchange=upd;
+   if(cur.done){x.disabled=true;x.checked=cur.picks[i]===j;if(j===it.answer)l.classList.add("ok");else if(cur.picks[i]===j)l.classList.add("bad")}
+   l.append(x,h("span",null,"ABCD"[j]+". "+o));b.append(l)});
+  if(cur.done){const e=h("div","exp");e.dir="auto";e.textContent=(cur.picks[i]===it.answer?"✓ Correct. ":"✗ Incorrect. Correct answer: "+"ABCD"[it.answer]+". "+it.options[it.answer]+". ")+it.explain;b.append(e)}
+  r.append(b)});
+ const m=h("div","err sans");
+ if(cur.done){const b=h("button","btn","Back to Today");b.onclick=()=>{cur=null;today();prog()};r.append(b);return}
+ const b=h("button","btn","Submit answers");b.onclick=()=>{
+  const picks=cur.items.map((_,i)=>{const c=document.querySelectorAll(`input[name=q${i}]`);let v=-1;c.forEach((x,j)=>{if(x.checked)v=j});return v});
+  const k=picks.indexOf(-1);if(k>=0){m.textContent="Please answer question "+(k+1)+" first.";$("#q"+k).scrollIntoView({block:"center"});return}
+  const now=Date.now();let sc=0;
+  cur.items.forEach((it,i)=>{const ok=picks[i]===it.answer;if(ok)sc++;S.q[it.key]={last:now,ok};const w=S.stats[it.target]||(S.stats[it.target]={c:0,t:0});w.t++;w.last=now;if(ok)w.c++});
+  S.hist.push({id:cur.i+1,date:dk(),s:sc,t:cur.items.length,sat:cur.sat});S.next++;save();
+  cur.done=true;cur.picks=picks;cur.sc=sc;today();prog();window.scrollTo(0,0)};
+ r.append(b,m)}
+
+function prog(){
+ const r=$("#v1");r.replaceChildren();
+ const{st,ds}=streakInfo(),T=S.hist.reduce((a,x)=>a+x.t,0),C=S.hist.reduce((a,x)=>a+x.s,0),acc=T?C/T:0;
+ $("#chip").textContent=st?st+" day streak":"Start your streak";
+ const top=h("div","card hero");top.append(ring(acc,150,Math.round(acc*100),"accuracy","%"));
+ const dy=h("div","days");for(let k=13;k>=0;k--){const d=new Date();d.setDate(d.getDate()-k);const e=h("i",ds.has(dk(d))?"lit":"");if(!k)e.classList.add("now");dy.append(e)}
+ top.append(h("p","mut","Last 14 days"),dy);r.append(top);
+ const g=h("div","grid");
+ [["Day streak",st],["Lessons done",S.hist.length],["New words",S.next*5],["Words in app",W.length]].forEach(([a,b])=>{const c=h("div","card"),n=h("div","big","0");count(n,b);c.append(n,h("div","mut",a));g.append(c)});
+ r.append(g);
+ const ws=Object.entries(S.stats).map(([w,x])=>({w,p:Math.round(x.c/x.t*100),t:x.t})).sort((a,b)=>a.p-b.p||b.t-a.t);
+ if(ws.length){r.append(h("h2",null,"Needs review"));ws.slice(0,8).forEach(x=>r.append(h("span","chip w",x.w+" · "+x.p+"%")));
+  r.append(h("h2",null,"Strongest"));ws.slice(-8).reverse().forEach(x=>r.append(h("span","chip s",x.w+" · "+x.p+"%")))}
+ if(S.hist.length){r.append(h("h2",null,"History"));S.hist.slice(-14).reverse().forEach(x=>r.append(h("div","mut sans",x.date+" — Lesson "+x.id+(x.sat?" (cumulative)":"")+": "+x.s+" / "+x.t)))}
+ else r.append(h("p","mut","Finish your first lesson to see your progress here."))}
+
+function rem(){
+ const r=$("#v2");r.replaceChildren();const c=h("div","card"),m=h("div","mut sans");
+ const l1=h("label","swrow"),cb=document.createElement("input");cb.type="checkbox";cb.className="sw";cb.checked=S.notif.on;l1.append(h("span",null,"Daily reminder"),cb);
+ const tm=document.createElement("input");tm.type="time";tm.value=String(S.notif.h).padStart(2,"0")+":"+String(S.notif.m).padStart(2,"0");
+ const sv=h("button","btn","Save reminder"),ts=h("button",null,"Send a test (5 s)");
+ sv.onclick=async()=>{S.notif.on=cb.checked;const[a,b]=(tm.value||"20:00").split(":");S.notif.h=+a;S.notif.m=+b;save();m.textContent=await sched()};
+ ts.onclick=async()=>{if(!LN){m.textContent="Reminders work in the installed Android app.";return}
+  const p=await LN.requestPermissions();if(p.display!=="granted"){m.textContent="Notification permission was not granted.";return}
+  await LN.schedule({notifications:[{id:99,title:"Lexicon",body:"Test notification: your reminders work.",schedule:{at:new Date(Date.now()+5000)}}]});m.textContent="Sent. Close the app and wait a few seconds."};
+ c.append(l1,tm,sv,h("p"),ts,h("p"),m);r.append(c)}
+async function sched(){
+ if(!LN)return "Saved. Reminders only work in the installed Android app.";
+ const ids=[1,2,3,4,5,6,7].map(id=>({id}));await LN.cancel({notifications:ids});if(!S.notif.on)return "Reminder turned off.";
+ const p=await LN.requestPermissions();if(p.display!=="granted")return "Notification permission was not granted. Enable it in Android settings.";
+ await LN.schedule({notifications:ids.map(({id})=>({id,title:"Lexicon",body:id===7?"Saturday: your cumulative review test is waiting.":"Your 5 new words are ready. Keep your streak going.",schedule:{on:{weekday:id,hour:S.notif.h,minute:S.notif.m},allowWhileIdle:true}}))});
+ return "Reminder set for "+String(S.notif.h).padStart(2,"0")+":"+String(S.notif.m).padStart(2,"0")+" every day."}
+
+function renderAll(){today();prog();rem()}
+function tab(n){[0,1,2].forEach(i=>{$("#v"+i).hidden=i!==n;$("#t"+i).classList.toggle("on",i===n)})}
+[0,1,2].forEach(i=>$("#t"+i).onclick=()=>tab(i));
+</script></body></html>

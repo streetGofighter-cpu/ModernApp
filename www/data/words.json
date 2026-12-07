@@ -1,0 +1,137 @@
+[
+ {
+  "word": "Ineffable",
+  "ipa": "/ɪnˈɛfəbəl/",
+  "definition": "Too great, deep, or intense to be expressed in words.",
+  "arabic": "حاجة أكبر من إنها تتوصف بالكلام.",
+  "nuance": "الكلمة دي غالبًا بتيجي مع إحساس مهيب أو جميل (حب، جمال، تجربة روحية)، ومستواها أدبي وروحاني. الفرق بينها وبين indescribable إن indescribable عامة وممكن تتقال على حاجة وحشة أو عادية، أما ineffable فيها احترام وهيبة، كأن اللغة نفسها مش كفاية.",
+  "example": "She tried to explain the ineffable calm she felt at the edge of the desert, but language kept failing her.",
+  "exampleAr": "حاولت تشرح الهدوء اللي مايتوصفش اللي حسّته على حافة الصحرا، بس اللغة فضلت تخذلها.",
+  "collocations": [
+   "ineffable beauty / joy / sadness",
+   "an ineffable sense of peace",
+   "the ineffable (noun: what can’t be said)",
+   "ineffable and sublime"
+  ],
+  "q": {
+   "type": "Contextual inference",
+   "q": "The mystic said the experience was ineffable; when pressed, he could only shake his head and smile. What does he most likely mean?",
+   "options": [
+    "It was too embarrassing to discuss",
+    "It lay beyond what words can convey",
+    "It was easily forgotten",
+    "It was widely misunderstood"
+   ],
+   "answer": 1,
+   "explain": "ابتسم وهز راسه لأن الكلام مش كفاية، فمعنى ineffable إنه أكبر من التعبير."
+  }
+ },
+ {
+  "word": "Liminal",
+  "ipa": "/ˈlɪmɪnəl/",
+  "definition": "Relating to a transitional in-between stage, on the threshold between one state and another.",
+  "arabic": "في المنطقة اللي بين مرحلتين، على العتبة، لا هنا ولا هناك.",
+  "nuance": "أكتر من مجرد transitional. liminal فيها إحساس إنك معلّق: سيبت حاجة ولسه ماوصلتش لحاجة، وفيه غموض وتوتر وإمكانيات. بتتستخدم كتير في علم النفس والأنثروبولوجيا. transitional كلمة محايدة وإدارية، أما liminal فيها عمق وجودي.",
+  "example": "Graduation left him in a liminal space: no longer a student, not yet anything else.",
+  "exampleAr": "التخرج سابه في منطقة ما بين بين: مبقاش طالب، ولسه مابقاش حاجة تانية.",
+  "collocations": [
+   "a liminal space / state / moment / period",
+   "liminal figure",
+   "exist in a liminal zone",
+   "on the liminal edge of"
+  ],
+  "q": {
+   "type": "Nuance and distinction",
+   "q": "Which situation is best described as liminal?",
+   "options": [
+    "A manager completing a routine report",
+    "An immigrant in the first months after leaving home, belonging fully to neither place",
+    "A student memorizing a poem",
+    "A chef following a familiar recipe"
+   ],
+   "answer": 1,
+   "explain": "liminal معناها عتبة بين مرحلتين: سيب مكان وماوصلش لمكان. الباقي مواقف ثابتة."
+  }
+ },
+ {
+  "word": "Cathartic",
+  "ipa": "/kəˈθɑːrtɪk/",
+  "definition": "Providing emotional release that relieves strong, pent-up feelings.",
+  "arabic": "بيفضّي الواحد من مشاعره المكبوتة وبيريّحه بعدها.",
+  "nuance": "الأصل يوناني ومعناه التطهير. الفكرة إن فيه ضغط مكتوم واتفرّج. الفرق بينها وبين relieving إن relieving عامة، أما cathartic لازم يكون وراها مشاعر قوية كانت محبوسة (حزن، غضب، ندم) وخرجت.",
+  "example": "Writing the letter he never intended to send proved strangely cathartic.",
+  "exampleAr": "كتابة الجواب اللي ماكانش ناوي يبعته طلعت مريّحة ومفرّغة له بشكل غريب.",
+  "collocations": [
+   "a cathartic experience / release / cry",
+   "find it cathartic to + verb",
+   "prove cathartic",
+   "catharsis (noun)"
+  ],
+  "q": {
+   "type": "Sentence completion",
+   "q": "After months of holding back his grief, the funeral speech was surprisingly ____, leaving him lighter than he had felt in a year.",
+   "options": [
+    "cathartic",
+    "tenuous",
+    "austere",
+    "divisive"
+   ],
+   "answer": 0,
+   "explain": "الحزن المكبوت اتفرّج وريّحه، ودي بالظبط فكرة cathartic."
+  }
+ },
+ {
+  "word": "Complacent",
+  "ipa": "/kəmˈpleɪsənt/",
+  "definition": "So satisfied with yourself or your situation that you stop making an effort or noticing risks.",
+  "arabic": "مرتاح لدرجة الاستهتار، فاكر إن كله تمام ومش محتاج يعمل حاجة.",
+  "nuance": "دايمًا نقد سلبي. الفرق بينها وبين content (راضي بشكل إيجابي) إن complacent فيها كسل وعمى عن الخطر، يعني الراحة بقت خطر. بتتقال على ناس وشركات وفرق بعد نجاح طويل.",
+  "example": "Success made the company complacent, blind to the quiet shifts reshaping its market.",
+  "exampleAr": "النجاح خلّى الشركة مستريّحة زيادة عن اللزوم، عمية عن التغيّرات الهادية اللي بتعيد تشكيل سوقها.",
+  "collocations": [
+   "grow / become / feel complacent",
+   "complacent about / in",
+   "complacency (noun)",
+   "dangerously complacent"
+  ],
+  "q": {
+   "type": "Incorrect usage detection",
+   "q": "Which sentence uses “complacent” INCORRECTLY?",
+   "options": [
+    "Years of easy wins made the champion complacent.",
+    "A complacent attitude toward safety can be dangerous.",
+    "She was complacent about her exam, so she studied every night until midnight.",
+    "The team grew complacent and stopped scouting its rivals."
+   ],
+   "answer": 2,
+   "explain": "complacent معناها استهتار وكسل، فمايصحش تتقال على حد بيذاكر لحد نص الليل."
+  }
+ },
+ {
+  "word": "Teleological",
+  "ipa": "/ˌtɛliəˈlɒdʒɪkəl/",
+  "definition": "Explaining something by its purpose or end goal rather than by its causes.",
+  "arabic": "بيفسّر الحاجة بالغاية أو الهدف منها، مش بالسبب اللي حصّلها.",
+  "nuance": "مصطلح فلسفي. الفرق بينها وبين purposeful إن purposeful بتوصف شخص بيتصرف بهدف، أما teleological فبتوصف طريقة تفسير أو نظرة للعالم: كل حاجة ماشية ناحية غاية. هتلاقيها في الفلسفة والبيولوجيا والتاريخ.",
+  "example": "A teleological view of history assumes that events are steadily moving toward some final purpose.",
+  "exampleAr": "النظرة الغائية للتاريخ بتفترض إن الأحداث ماشية بثبات ناحية غاية نهائية.",
+  "collocations": [
+   "a teleological argument / explanation / view",
+   "teleological thinking",
+   "teleology (noun)",
+   "a teleological account of"
+  ],
+  "q": {
+   "type": "Meaning in context",
+   "q": "“Ancient thinkers often gave teleological explanations: rain falls so that crops can grow.” What makes this explanation teleological?",
+   "options": [
+    "It explains rain by its purpose",
+    "It explains rain by a chemical process",
+    "It denies that rain has any effect",
+    "It is based on controlled experiments"
+   ],
+   "answer": 0,
+   "explain": "المطر بيتفسّر بالغاية (عشان الزرع يكبر) مش بالسبب الفيزيائي، وده معنى teleological."
+  }
+ }
+]
